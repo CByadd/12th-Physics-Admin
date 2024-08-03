@@ -1,0 +1,361 @@
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: 0;
+  -webkit-tap-highlight-color:  rgba(255, 255, 255, 0);
+  /* font-family: trap; */
+}
+
+
+
+
+@font-face {
+  font-family: trap;
+  src: url(/Trap.otf);
+}
+
+body{
+  width: 100%;
+  height: 100%;
+  display:flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  background: rgb(255, 255, 255);
+  position: relative;
+  overflow-x: hidden;
+  font-family: trap;
+}
+
+.maincontainer{
+  width: 100dvw;
+  height: 100%;
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  /* justify-content: center; */
+  align-items: center;
+  background: white;
+  overflow-x: hidden;
+  position: relative;
+  font-family: trap;
+
+}
+
+.maincontainer p{
+  margin: 1rem;
+}
+
+
+.navbar{
+  display: flex;
+  width: 90%;
+  align-items: center;
+  justify-content: space-between;
+  margin: 1rem;
+  height: max-content;
+  /* background: cyan; */
+  /* position: sticky; */
+  top: 0;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.navbar h1{
+  font-size: 1.5rem;
+}
+
+.navbar span {
+  width: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: max-content;
+  /* background: lightcoral; */
+  gap: 1rem;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  /* flex-wrap: wrap;
+
+   */
+   /* flex-direction: column; */
+}
+
+.navbar span button{
+  width: max-content;
+  height: 4rem;
+  border-radius: 10px;
+  border: none;
+  font-size: .9rem;
+  font-family: trap;
+  background: black;
+  color: white;
+  transition: .3s ease;
+  cursor: pointer;
+  padding: 1rem;
+}
+
+
+
+
+
+
+.detailsbox{
+  background: rgb(255, 255, 255);
+  width: 95%;
+  padding: 10px;
+  font-size: 8px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  border: 2px solid black;
+  justify-content: space-between;
+  /* height: 200px; */
+}
+
+.detailsbox h4{
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  display: flex;
+  position: relative;
+  align-items: center;
+  /* justify-content: center; */
+}
+
+.name-box{
+  width: 40%;
+display: flex;
+justify-content: space-between;
+padding-right: 30%;
+align-items: center;
+text-align: center;
+}
+
+.detailsbox p span{
+font-size: large;
+display: flex;
+align-items: center;
+justify-content: space-around;
+width: max-content;
+
+}
+
+.mark{
+  /* margin: 1rem; */
+  /* background: lightgoldenrodyellow; */
+  font-size: 1.2rem;
+
+}
+
+.mark a{
+  color: red;
+  font-size: 1.8rem;
+  font-weight: 1000;
+}
+.score-container{
+  width: 90%;
+  height: max-content;
+  /* overflow-x: hidden; */
+  /* overflow-y: auto; */
+  /* background: aqua; */
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  /* justify-content: center; */
+  align-items: center;
+  
+  /* background: rgb(238, 17, 17); */
+  gap: 1rem;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+
+}
+
+.score-container ul{
+  height: max-content;
+  /* width: 100%; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  
+  
+  
+}
+
+.score-container li{
+  /* width: 100%; */
+  height: auto;
+  /* background: violet; */
+  /* margin: 1rem; */
+  font-size: 25px;
+  display: flex;
+  flex-direction: row;
+
+}
+
+
+
+
+
+.keep-alive-button.active {
+  background-color: green;
+}
+
+.keep-alive-button.inactive {
+  background-color: red;
+}
+
+.login-status-button.enabled {
+  background-color: green;
+}
+
+.login-status-button.disabled {
+  background-color: red;
+}
+
+.login-status-button{
+  display: flex;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  font-size: 1rem;
+  text-align: center;
+  
+}
+
+
+.login-status-icon{
+  font-size: 1.5rem;
+  transition: .2s ease;
+}
+.login-status-button p{
+  font-size: 1rem;
+}
+
+.download-button{
+  display: flex;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.download-icon{
+  font-size: 1.5rem;
+}
+
+.download-button p{
+  font-size: 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.download-button img{
+  max-height: 90%;
+}
+
+.keep-alive-button{
+  display: flex;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+}
+
+.keep-alive-icon{
+  font-size: 1.5rem;
+}
+
+.keep-alive-button p{
+  font-size: 1rem;
+}
+
+
+
+.tdeatails{
+  background: rgb(255, 255, 255);
+  width: 90%;
+  display: flex;
+  align-items: center;
+  justify-content:center;
+  height: 3.5rem;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  gap: 1rem;
+  webkit-box-shadow: 1px 3px 49px 0px rgba(0,0,0,0.75);
+  -moz-box-shadow: 1px 3px 49px 0px rgba(0,0,0,0.75);
+  box-shadow: 1px 3px 49px 0px rgba(0,0,0,0.75);
+
+}
+
+
+
+.tscore{
+  color: red;
+  font-size: 1.4rem;
+}
+
+
+@media only screen and (max-width: 700px){
+
+  .navbar{
+    justify-content: center;
+  }
+
+  .navbar span{
+    flex-direction: column;
+  }
+
+  .navbar span button{
+    width: 100%;
+  }
+  .download-button p{
+    font-size: 1.2rem;
+  }
+
+  .keep-alive-button p{
+    font-size: 1.2rem;
+  }
+
+  .login-status-button p{
+    font-size: 1.2rem;
+  }
+
+  .score-container li{
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .name-box{
+    width: max-content;
+    flex-direction: column;
+    /* background: lightpink; */
+    gap: 1rem;
+    
+  }
+
+  .name-box span{
+    display: flex;
+    /* background: red; */
+    width: 100%;
+    justify-content: left;
+  }
+
+  .detailsbox h4{
+    justify-content: safe;
+  }
+
+  .name-box{
+    align-items: flex-start;
+  }
+
+
+
+}
