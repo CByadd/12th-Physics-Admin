@@ -202,7 +202,7 @@ width: max-content;
 
 
 .keep-alive-button.active {
-  background-color: green;
+  background-color: rgb(1, 179, 69);
 }
 
 .keep-alive-button.inactive {
@@ -210,7 +210,7 @@ width: max-content;
 }
 
 .login-status-button.enabled {
-  background-color: green;
+  background-color: rgb(1, 179, 69);
 }
 
 .login-status-button.disabled {
